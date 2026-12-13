@@ -1,66 +1,62 @@
 
-# 👨🏻‍💻 Caio Martins Marcellino
+# Caio Martins Marcellino
 
 **`Desenvolvedor Back-End em formação`**
 
-Me chamo Caio Martins, sou do interior de São Paulo e atualmente curso Desenvolvimento de Sistemas no SENAI. Gosto de programação, principalmente da parte de Back-End, em que venho desenvolvendo projetos com PHP, Laravel, APIs REST e bancos de dados.
+Me chamo Caio Martins e atualmente curso Desenvolvimento de Sistemas no SENAI. O que mais me interessa na programação é a parte que fica por trás das interfaces: criar APIs, trabalhar com bancos de dados e desenvolver as regras de negócio de uma aplicação.
 
-Além de desenvolver novas funcionalidades, tenho interesse em entender como as aplicações funcionam, como proteger seus dados e como melhorar a qualidade do código através de testes automatizados. Atualmente, busco minha primeira oportunidade de estágio na área de desenvolvimento de software.
+PHP e Laravel são as tecnologias que mais utilizo nos meus projetos. Também venho aprofundando meus conhecimentos em arquitetura de software, segurança de aplicações e testes automatizados.
+
+Atualmente, busco minha primeira oportunidade de estágio em desenvolvimento de software.
 
 <p align="left">
     <a href="https://www.linkedin.com/in/caio-martins-8116013aa/">
-        <img 
-            alt="LinkedIn" 
-            title="Meu LinkedIn" 
-            src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"
-        />
+        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="https://caio-martins-portfolio.netlify.app/">
-        <img 
-            alt="Portfólio" 
-            title="Meu portfólio pessoal" 
-            src="https://img.shields.io/badge/Portfólio-1A1B27?style=for-the-badge&logo=netlify&logoColor=70A5FD"
-        />
+        <img src="https://img.shields.io/badge/Portfólio-8ECAE6?style=for-the-badge&logo=netlify&logoColor=101010" alt="Portfólio" />
     </a>
     <a href="https://github.com/caiomarcellino11?tab=repositories">
-        <img 
-            alt="Repositórios" 
-            title="Meus projetos" 
-            src="https://img.shields.io/badge/Projetos-1A1B27?style=for-the-badge&logo=github&logoColor=white"
-        />
+        <img src="https://img.shields.io/badge/Projetos-21262D?style=for-the-badge&logo=github&logoColor=white" alt="Projetos" />
     </a>
 </p>
 
 ---
 
-### 🤖 Linguagens e tecnologias
+### 💻 Linguagens e tecnologias
 
-<img align="left" alt="PHP" title="PHP" width="55px" style="padding-right: 12px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" />
-<img align="left" alt="Laravel" title="Laravel" width="55px" style="padding-right: 12px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" />
-<img align="left" alt="PostgreSQL" title="PostgreSQL" width="55px" style="padding-right: 12px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
-<img align="left" alt="MySQL" title="MySQL" width="55px" style="padding-right: 12px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
-<img align="left" alt="SQLite" title="SQLite" width="55px" style="padding-right: 12px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" />
-<img align="left" alt="JavaScript" title="JavaScript" width="55px" style="padding-right: 12px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-<img align="left" alt="HTML" title="HTML" width="55px" style="padding-right: 12px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-<img align="left" alt="CSS" title="CSS" width="55px" style="padding-right: 12px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-<img align="left" alt="Git" title="Git" width="55px" style="padding-right: 12px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-<img align="left" alt="Docker" title="Docker" width="55px" style="padding-right: 12px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
-<img align="left" alt="Linux" title="Linux" width="55px" style="padding-right: 12px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
-<img align="left" alt="Composer" title="Composer" width="55px" style="padding-right: 12px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg" />
+**Principais tecnologias**
 
-<br/>
-<br/>
-<br/>
+<p align="left">
+    <img height="48" src="https://skillicons.dev/icons?i=php" alt="PHP" title="PHP" />
+    <img height="48" src="https://skillicons.dev/icons?i=laravel" alt="Laravel" title="Laravel" />
+    <img height="48" src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" title="PostgreSQL" />
+    <img height="48" src="https://skillicons.dev/icons?i=mysql" alt="MySQL" title="MySQL" />
+    <img height="48" src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" title="SQLite" />
+    <img height="48" src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" />
+    <img height="48" src="https://skillicons.dev/icons?i=html" alt="HTML" title="HTML" />
+    <img height="48" src="https://skillicons.dev/icons?i=css" alt="CSS" title="CSS" />
+</p>
 
-### 📚 Também venho estudando
+**Ferramentas de desenvolvimento**
 
-<img align="left" alt="Python" title="Python" width="55px" style="padding-right: 12px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-<img align="left" alt="Node.js" title="Node.js" width="55px" style="padding-right: 12px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
-<img align="left" alt="MongoDB" title="MongoDB" width="55px" style="padding-right: 12px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" />
+<p align="left">
+    <img height="48" src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" />
+    <img height="48" src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" />
+    <img height="48" src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" />
+    <img height="48" src="https://skillicons.dev/icons?i=linux" alt="Linux" title="Linux" />
+    <img height="48" src="https://skillicons.dev/icons?i=vscode" alt="VS Code" title="VS Code" />
+    <img height="48" src="https://skillicons.dev/icons?i=netlify" alt="Netlify" title="Netlify" />
+</p>
 
-<br/>
-<br/>
-<br/>
+**Também venho estudando**
+
+<p align="left">
+    <img height="48" src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" />
+    <img height="48" src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" />
+    <img height="48" src="https://skillicons.dev/icons?i=express" alt="Express" title="Express" />
+    <img height="48" src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" title="MongoDB" />
+</p>
 
 ---
 
@@ -68,31 +64,36 @@ Além de desenvolver novas funcionalidades, tenho interesse em entender como as 
 
 **[Sistema APR — Análise Preliminar de Risco](https://github.com/caiomarcellino11/sistema-apr)**
 
-Um dos projetos mais completos em que trabalhei até hoje. Desenvolvido em equipe no SENAI, o sistema surgiu da necessidade de facilitar o preenchimento, gerenciamento e emissão de APRs.
+Um dos projetos mais completos em que trabalhei até hoje. Desenvolvido em equipe no SENAI, o sistema tem como objetivo facilitar a elaboração, o gerenciamento e a emissão de APRs.
 
-Durante o desenvolvimento, tive a oportunidade de aprofundar meus conhecimentos em arquitetura MVC, autenticação, autorização, segurança, transações de banco de dados e testes automatizados.
+Nesse projeto, pude colocar em prática conhecimentos de arquitetura MVC, APIs REST, autenticação, autorização, transações de banco de dados e testes automatizados, além de participar da implantação da aplicação utilizando Docker e Render.
 
-O projeto conta com **490 testes aprovados e 3.163 asserções**, conforme os resultados registrados na documentação, além de uma demonstração hospedada no Render utilizando Docker e PostgreSQL.
+A última execução da suíte registrada na documentação do projeto conta com **490 testes aprovados e 3.163 asserções**.
 
 `PHP` `Laravel` `PostgreSQL` `Sanctum` `PHPUnit` `Docker`
 
-[Repositório](https://github.com/caiomarcellino11/sistema-apr) • [Demonstração online](https://sistema-apr.onrender.com/) • [Documentação](https://github.com/caiomarcellino11/sistema-apr/blob/main/README.md)
+<p align="left">
+    <a href="https://github.com/caiomarcellino11/sistema-apr">
+        <img src="https://img.shields.io/badge/Repositório-21262D?style=flat-square&logo=github&logoColor=white" alt="Repositório" />
+    </a>
+    <a href="https://sistema-apr.onrender.com/">
+        <img src="https://img.shields.io/badge/Demonstração-8ECAE6?style=flat-square&logo=render&logoColor=101010" alt="Demonstração" />
+    </a>
+</p>
 
 ---
 
 ### 📊 Estatísticas
 
-<p>
-    <img 
-        align="left" 
-        alt="Estatísticas do GitHub" 
-        height="180" 
-        src="https://github-readme-stats.vercel.app/api?username=caiomarcellino11&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+<p align="left">
+    <img
+        alt="Estatísticas do GitHub"
+        height="180"
+        src="https://github-readme-stats.vercel.app/api?username=caiomarcellino11&show_icons=true&locale=pt-br&bg_color=0D1117&title_color=8ECAE6&text_color=C9D1D9&icon_color=8ECAE6&border_color=30363D&ring_color=8ECAE6"
     />
-    <img 
-        align="left" 
-        alt="Linguagens mais utilizadas" 
-        height="180" 
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=caiomarcellino11&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8&locale=pt-br" 
+    <img
+        alt="Linguagens mais utilizadas"
+        height="180"
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=caiomarcellino11&layout=compact&langs_count=8&locale=pt-br&custom_title=Tecnologias&bg_color=0D1117&title_color=8ECAE6&text_color=C9D1D9&border_color=30363D"
     />
 </p>
