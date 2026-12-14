@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="56" viewBox="0 0 260 56" role="img" aria-labelledby="title desc">
+<title id="title">CM.</title><desc id="desc">Assinatura visual CM. com traço azul animado com pausas.</desc>
+<style>text{font-family:system-ui,Segoe UI,sans-serif} .mono{font-family:ui-monospace,Consolas,monospace} .signature{animation:draw 14s ease-in-out infinite both}@keyframes draw{0%{stroke-dasharray:100;stroke-dashoffset:100}39%,97%{stroke-dasharray:100;stroke-dashoffset:0}100%{stroke-dasharray:100;stroke-dashoffset:100}}
+@media (prefers-reduced-motion: reduce) { * {animation:none!important;} }
+</style>
+<text x="0" y="45" font-size="44" font-weight="800" fill="#C0CAF5">CM<tspan fill="#70A5FD">.</tspan></text><path d="M104 37H250" stroke="#363B55" stroke-width="2"/><path class="signature" d="M104 37H250" pathLength="100" stroke="#70A5FD" stroke-width="2" stroke-linecap="round"/>
+</svg>
