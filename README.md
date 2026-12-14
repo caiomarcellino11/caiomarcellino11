@@ -1,25 +1,19 @@
 
-# Caio Martins Marcellino
+# 👨🏻‍💻 Caio Martins Marcellino
 
 **`Desenvolvedor Back-End em formação`**
 
-Me chamo Caio Martins e atualmente curso Desenvolvimento de Sistemas no SENAI. O que mais me interessa na programação é a parte que fica por trás das interfaces: criar APIs, trabalhar com bancos de dados e desenvolver as regras de negócio de uma aplicação.
+Me chamo Caio Martins e atualmente curso Desenvolvimento de Sistemas no SENAI. Gosto principalmente de trabalhar com Back-End, desenvolver APIs e entender como as aplicações se conectam aos bancos de dados.
 
-PHP e Laravel são as tecnologias que mais utilizo nos meus projetos. Também venho aprofundando meus conhecimentos em arquitetura de software, segurança de aplicações e testes automatizados.
+PHP e Laravel são as tecnologias que mais utilizo nos meus projetos. Também venho estudando segurança de aplicações e testes automatizados. Atualmente, busco minha primeira oportunidade de estágio em desenvolvimento de software.
 
-Atualmente, busco minha primeira oportunidade de estágio em desenvolvimento de software.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caio-martins-8116013aa/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-1A1B27?style=for-the-badge&logo=netlify&logoColor=70A5FD)](https://caio-martins-portfolio.netlify.app/)
+[![Projetos](https://img.shields.io/badge/Projetos-1A1B27?style=for-the-badge&logo=github&logoColor=BF91F3)](https://github.com/caiomarcellino11?tab=repositories)
 
-<p align="left">
-    <a href="https://www.linkedin.com/in/caio-martins-8116013aa/">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://caio-martins-portfolio.netlify.app/">
-        <img src="https://img.shields.io/badge/Portfólio-8ECAE6?style=for-the-badge&logo=netlify&logoColor=101010" alt="Portfólio" />
-    </a>
-    <a href="https://github.com/caiomarcellino11?tab=repositories">
-        <img src="https://img.shields.io/badge/Projetos-21262D?style=for-the-badge&logo=github&logoColor=white" alt="Projetos" />
-    </a>
-</p>
+<a href="https://caio-martins-portfolio.netlify.app/">
+  <img src="./assets/cm-signature.svg" width="260" alt="CM. — assinatura do meu portfólio" />
+</a>
 
 ---
 
@@ -27,36 +21,18 @@ Atualmente, busco minha primeira oportunidade de estágio em desenvolvimento de 
 
 **Principais tecnologias**
 
-<p align="left">
-    <img height="48" src="https://skillicons.dev/icons?i=php" alt="PHP" title="PHP" />
-    <img height="48" src="https://skillicons.dev/icons?i=laravel" alt="Laravel" title="Laravel" />
-    <img height="48" src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" title="PostgreSQL" />
-    <img height="48" src="https://skillicons.dev/icons?i=mysql" alt="MySQL" title="MySQL" />
-    <img height="48" src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" title="SQLite" />
-    <img height="48" src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" />
-    <img height="48" src="https://skillicons.dev/icons?i=html" alt="HTML" title="HTML" />
-    <img height="48" src="https://skillicons.dev/icons?i=css" alt="CSS" title="CSS" />
-</p>
+<img src="./assets/stack-pulse.svg" width="464" alt="PHP, Laravel, PostgreSQL, MySQL, SQLite, JavaScript, HTML e CSS" />
 
 **Ferramentas de desenvolvimento**
 
-<p align="left">
-    <img height="48" src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" />
-    <img height="48" src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" />
-    <img height="48" src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" />
-    <img height="48" src="https://skillicons.dev/icons?i=linux" alt="Linux" title="Linux" />
-    <img height="48" src="https://skillicons.dev/icons?i=vscode" alt="VS Code" title="VS Code" />
-    <img height="48" src="https://skillicons.dev/icons?i=netlify" alt="Netlify" title="Netlify" />
-</p>
+<img height="48" src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,netlify&amp;theme=dark" alt="Git, GitHub, Docker, Linux, VS Code e Netlify" />
 
 **Também venho estudando**
 
-<p align="left">
-    <img height="48" src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" />
-    <img height="48" src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" />
-    <img height="48" src="https://skillicons.dev/icons?i=express" alt="Express" title="Express" />
-    <img height="48" src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" title="MongoDB" />
-</p>
+<img width="48" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" />
+<img width="48" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" />
+<img width="48" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" alt="Express" />
+<img width="48" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" />
 
 ---
 
@@ -64,36 +40,21 @@ Atualmente, busco minha primeira oportunidade de estágio em desenvolvimento de 
 
 **[Sistema APR — Análise Preliminar de Risco](https://github.com/caiomarcellino11/sistema-apr)**
 
-Um dos projetos mais completos em que trabalhei até hoje. Desenvolvido em equipe no SENAI, o sistema tem como objetivo facilitar a elaboração, o gerenciamento e a emissão de APRs.
+Um dos projetos mais completos em que trabalhei no SENAI. Desenvolvido em equipe, o sistema facilita a elaboração, o gerenciamento e a emissão de APRs. Nele pude aplicar conhecimentos de MVC, autenticação, autorização, transações e testes automatizados. A aplicação foi hospedada no Render com Docker e PostgreSQL.
 
-Nesse projeto, pude colocar em prática conhecimentos de arquitetura MVC, APIs REST, autenticação, autorização, transações de banco de dados e testes automatizados, além de participar da implantação da aplicação utilizando Docker e Render.
+[Repositório](https://github.com/caiomarcellino11/sistema-apr) · [Demonstração online](https://sistema-apr.onrender.com/) · [Documentação](https://github.com/caiomarcellino11/sistema-apr/blob/main/README.md)
 
-A última execução da suíte registrada na documentação do projeto conta com **490 testes aprovados e 3.163 asserções**.
+<img src="./assets/api-flow.svg" width="720" alt="Fluxo conceitual de uma requisição autenticada e sua resposta pela API" />
+<img src="./assets/architecture.svg" width="720" alt="Organização conceitual do Back-End em rotas, controllers, services e models" />
+<img src="./assets/terminal-tests.svg" width="720" alt="Resultado documentado do projeto em equipe: 490 testes aprovados e 3.163 asserções" />
 
-`PHP` `Laravel` `PostgreSQL` `Sanctum` `PHPUnit` `Docker`
-
-<p align="left">
-    <a href="https://github.com/caiomarcellino11/sistema-apr">
-        <img src="https://img.shields.io/badge/Repositório-21262D?style=flat-square&logo=github&logoColor=white" alt="Repositório" />
-    </a>
-    <a href="https://sistema-apr.onrender.com/">
-        <img src="https://img.shields.io/badge/Demonstração-8ECAE6?style=flat-square&logo=render&logoColor=101010" alt="Demonstração" />
-    </a>
-</p>
+<sub>Diagramas conceituais e representação do resultado documentado da suíte de testes; não são uma execução ao vivo.</sub>
 
 ---
 
 ### 📊 Estatísticas
 
 <p align="left">
-    <img
-        alt="Estatísticas do GitHub"
-        height="180"
-        src="https://github-readme-stats.vercel.app/api?username=caiomarcellino11&show_icons=true&locale=pt-br&bg_color=0D1117&title_color=8ECAE6&text_color=C9D1D9&icon_color=8ECAE6&border_color=30363D&ring_color=8ECAE6"
-    />
-    <img
-        alt="Linguagens mais utilizadas"
-        height="180"
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=caiomarcellino11&layout=compact&langs_count=8&locale=pt-br&custom_title=Tecnologias&bg_color=0D1117&title_color=8ECAE6&text_color=C9D1D9&border_color=30363D"
-    />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=caiomarcellino11&amp;show_icons=true&amp;theme=tokyonight&amp;locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caiomarcellino11&amp;theme=tokyonight&amp;layout=compact&amp;langs_count=8&amp;locale=pt-br&amp;custom_title=Tecnologias" alt="Linguagens mais utilizadas" />
 </p>
