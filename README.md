@@ -1,4 +1,3 @@
-
 # 👨🏻‍💻 Caio Martins Marcellino
 
 **`Desenvolvedor Back-End em formação`**
@@ -12,7 +11,7 @@ PHP e Laravel são as tecnologias que mais utilizo nos meus projetos. Também ve
 [![Projetos](https://img.shields.io/badge/Projetos-1A1B27?style=for-the-badge&logo=github&logoColor=BF91F3)](https://github.com/caiomarcellino11?tab=repositories)
 
 <a href="https://caio-martins-portfolio.netlify.app/">
-  <img src="./assets/cm-signature.svg" width="260" alt="CM. — assinatura do meu portfólio" />
+  <img src="./assets/cm-signature-v2.svg" width="260" alt="CM. — assinatura do meu portfólio" />
 </a>
 
 ---
@@ -21,7 +20,7 @@ PHP e Laravel são as tecnologias que mais utilizo nos meus projetos. Também ve
 
 **Principais tecnologias**
 
-<img src="./assets/stack-pulse.svg" width="464" alt="PHP, Laravel, PostgreSQL, MySQL, SQLite, JavaScript, HTML e CSS" />
+<img src="./assets/stack-pulse-v2.svg" width="464" alt="PHP, Laravel, PostgreSQL, MySQL, SQLite, JavaScript, HTML e CSS" />
 
 **Ferramentas de desenvolvimento**
 
@@ -29,10 +28,9 @@ PHP e Laravel são as tecnologias que mais utilizo nos meus projetos. Também ve
 
 **Também venho estudando**
 
-<img width="48" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" />
-<img width="48" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" />
-<img width="48" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" alt="Express" />
-<img width="48" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" />
+<p align="left">
+  <img height="48" src="https://skillicons.dev/icons?i=py,nodejs,express,mongodb&amp;theme=dark" alt="Python, Node.js, Express e MongoDB" />
+</p>
 
 ---
 
@@ -44,9 +42,9 @@ Um dos projetos mais completos em que trabalhei no SENAI. Desenvolvido em equipe
 
 [Repositório](https://github.com/caiomarcellino11/sistema-apr) · [Demonstração online](https://sistema-apr.onrender.com/) · [Documentação](https://github.com/caiomarcellino11/sistema-apr/blob/main/README.md)
 
-<img src="./assets/api-flow.svg" width="720" alt="Fluxo conceitual de uma requisição autenticada e sua resposta pela API" />
-<img src="./assets/architecture.svg" width="720" alt="Organização conceitual do Back-End em rotas, controllers, services e models" />
-<img src="./assets/terminal-tests.svg" width="720" alt="Resultado documentado do projeto em equipe: 490 testes aprovados e 3.163 asserções" />
+<img src="./assets/api-flow-v2.svg" width="720" alt="Fluxo conceitual de uma requisição autenticada e sua resposta pela API" />
+<img src="./assets/architecture-v2.svg" width="720" alt="Organização conceitual do Back-End em rotas, controllers, services e models" />
+<img src="./assets/terminal-tests-v2.svg" width="720" alt="Resultado documentado do projeto em equipe: 490 testes aprovados e 3.163 asserções" />
 
 <sub>Diagramas conceituais e representação do resultado documentado da suíte de testes; não são uma execução ao vivo.</sub>
 
