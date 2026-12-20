@@ -6,21 +6,11 @@
 
 Estudo Desenvolvimento de Sistemas no SENAI de Americana e busco meu primeiro estágio em desenvolvimento de software.
 
-O que mais gosto no Back-End é transformar situações do dia a dia em código. Se um corte termina às 14h40, como impedir que o mesmo barbeiro receba outro cliente às 14h30? Foi uma das questões que resolvi com PHP, Laravel e PostgreSQL no projeto Navalha Clássica.
+Nos projetos do SENAI, trabalho principalmente com PHP, Laravel e PostgreSQL. Gosto de desenvolver APIs e, nos últimos projetos, passei a estudar mais sobre controle de acesso e testes automatizados.
 
 [LinkedIn](https://www.linkedin.com/in/caio-martins-8116013aa/) · [Portfólio](https://caio-martins-portfolio.netlify.app/) · [Repositórios](https://github.com/caiomarcellino11?tab=repositories)
 
 ## Projetos em destaque
-
-### 💈 Navalha Clássica
-
-Desenvolvi o Back-End deste sistema de gestão para barbearias em dupla com a Beatriz, que cuidou do Front-End. A cada agendamento, o servidor calcula o valor e a duração do atendimento, verifica a agenda do barbeiro e reserva os produtos em estoque.
-
-`PHP` `Laravel 13` `PostgreSQL` `Sanctum`
-
-<img src="./assets/agenda.svg" width="560" alt="Um atendimento confirmado das 14h às 14h40 impede uma reserva das 14h30 às 15h para o mesmo barbeiro." />
-
-[Demonstração](https://navalha-classica.onrender.com/) · [Repositório](https://github.com/caiomarcellino11/navalha-classica) · [Como valido os horários](https://github.com/caiomarcellino11/navalha-classica/blob/main/app/Services/AgendamentoService.php)
 
 ### 📋 Sistema APR
 
@@ -32,11 +22,21 @@ No SENAI, trabalhei em equipe em um sistema para elaborar e emitir Análises Pre
 
 [Demonstração](https://sistema-apr.onrender.com/) · [Repositório](https://github.com/caiomarcellino11/sistema-apr) · [Código do serviço](https://github.com/caiomarcellino11/sistema-apr/blob/main/backend/app/Services/AprService.php)
 
-#### Testes automatizados
+### 💈 Navalha Clássica
+
+Desenvolvi o Back-End deste sistema de gestão para barbearias em dupla com a Beatriz, que cuidou do Front-End. A cada agendamento, o servidor calcula o valor e a duração do atendimento, verifica a agenda do barbeiro e reserva os produtos em estoque.
+
+`PHP` `Laravel 13` `PostgreSQL` `Sanctum`
+
+<img src="./assets/agenda.svg" width="560" alt="Um atendimento confirmado das 14h às 14h40 impede uma reserva das 14h30 às 15h para o mesmo barbeiro." />
+
+[Demonstração](https://navalha-classica.onrender.com/) · [Repositório](https://github.com/caiomarcellino11/navalha-classica) · [Como valido os horários](https://github.com/caiomarcellino11/navalha-classica/blob/main/app/Services/AgendamentoService.php)
+
+### Testes automatizados
 
 Resultados registrados pelas equipes na documentação de cada projeto.
 
-<img src="./assets/testes.svg" width="560" alt="Navalha Clássica, 450 testes aprovados e 2.595 asserções. Sistema APR, 490 testes aprovados e 3.163 asserções." />
+<img src="./assets/testes.svg" width="560" alt="Sistema APR, 490 testes aprovados e 3.163 asserções. Navalha Clássica, 450 testes aprovados e 2.595 asserções." />
 
 ## Tecnologias
 
