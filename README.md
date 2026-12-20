@@ -2,55 +2,57 @@
 
 **`Desenvolvedor Back-End em formação`**
 
-Me chamo Caio Martins e atualmente curso Desenvolvimento de Sistemas no SENAI. Gosto principalmente de trabalhar com Back-End, desenvolver APIs e entender como as aplicações se conectam aos bancos de dados.
+<img src="./assets/assinatura.svg" width="88" alt="CM." align="right" />
 
-PHP e Laravel são as tecnologias que mais utilizo nos meus projetos. Também venho estudando segurança de aplicações e testes automatizados. Atualmente, busco minha primeira oportunidade de estágio em desenvolvimento de software.
+Estudo Desenvolvimento de Sistemas no SENAI de Americana e busco meu primeiro estágio em desenvolvimento de software.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caio-martins-8116013aa/)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-1A1B27?style=for-the-badge&logo=netlify&logoColor=70A5FD)](https://caio-martins-portfolio.netlify.app/)
-[![Projetos](https://img.shields.io/badge/Projetos-1A1B27?style=for-the-badge&logo=github&logoColor=BF91F3)](https://github.com/caiomarcellino11?tab=repositories)
+O que mais gosto no Back-End é transformar situações do dia a dia em código. Se um corte termina às 14h40, como impedir que o mesmo barbeiro receba outro cliente às 14h30? Foi uma das questões que resolvi com PHP, Laravel e PostgreSQL no projeto Navalha Clássica.
 
-<a href="https://caio-martins-portfolio.netlify.app/">
-  <img src="./assets/cm-signature-v2.svg" width="260" alt="CM. — assinatura do meu portfólio" />
-</a>
+[LinkedIn](https://www.linkedin.com/in/caio-martins-8116013aa/) · [Portfólio](https://caio-martins-portfolio.netlify.app/) · [Repositórios](https://github.com/caiomarcellino11?tab=repositories)
 
----
+## Projetos em destaque
 
-### 💻 Linguagens e tecnologias
+### 💈 Navalha Clássica
 
-**Principais tecnologias**
+Desenvolvi o Back-End deste sistema de gestão para barbearias em dupla com a Beatriz, que cuidou do Front-End. A cada agendamento, o servidor calcula o valor e a duração do atendimento, verifica a agenda do barbeiro e reserva os produtos em estoque.
 
-<img src="./assets/stack-pulse-v2.svg" width="464" alt="PHP, Laravel, PostgreSQL, MySQL, SQLite, JavaScript, HTML e CSS" />
+`PHP` `Laravel 13` `PostgreSQL` `Sanctum`
 
-**Ferramentas de desenvolvimento**
+<img src="./assets/agenda.svg" width="560" alt="Um atendimento confirmado das 14h às 14h40 impede uma reserva das 14h30 às 15h para o mesmo barbeiro." />
 
-<img height="48" src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,netlify&amp;theme=dark" alt="Git, GitHub, Docker, Linux, VS Code e Netlify" />
+[Demonstração](https://navalha-classica.onrender.com/) · [Repositório](https://github.com/caiomarcellino11/navalha-classica) · [Como valido os horários](https://github.com/caiomarcellino11/navalha-classica/blob/main/app/Services/AgendamentoService.php)
 
-**Também venho estudando**
+### 📋 Sistema APR
 
-<p align="left">
-  <img height="48" src="https://skillicons.dev/icons?i=py,nodejs,express,mongodb&amp;theme=dark" alt="Python, Node.js, Express e MongoDB" />
-</p>
+No SENAI, trabalhei em equipe em um sistema para elaborar e emitir Análises Preliminares de Risco em PDF. No Back-End, pratiquei autenticação e controle de acesso para que cada usuário encontre suas próprias APRs.
 
----
+`PHP` `Laravel 13` `PostgreSQL` `Docker`
 
-### 🚀 Projeto em destaque
+<img src="./assets/api.svg" width="560" alt="Exemplo de consulta à API. O Sanctum autentica a requisição e a API devolve as APRs do usuário em JSON." />
 
-**[Sistema APR — Análise Preliminar de Risco](https://github.com/caiomarcellino11/sistema-apr)**
+[Demonstração](https://sistema-apr.onrender.com/) · [Repositório](https://github.com/caiomarcellino11/sistema-apr) · [Código do serviço](https://github.com/caiomarcellino11/sistema-apr/blob/main/backend/app/Services/AprService.php)
 
-Um dos projetos mais completos em que trabalhei no SENAI. Desenvolvido em equipe, o sistema facilita a elaboração, o gerenciamento e a emissão de APRs. Nele pude aplicar conhecimentos de MVC, autenticação, autorização, transações e testes automatizados. A aplicação foi hospedada no Render com Docker e PostgreSQL.
+#### Testes automatizados
 
-[Repositório](https://github.com/caiomarcellino11/sistema-apr) · [Demonstração online](https://sistema-apr.onrender.com/) · [Documentação](https://github.com/caiomarcellino11/sistema-apr/blob/main/README.md)
+Resultados registrados pelas equipes na documentação de cada projeto.
 
-<img src="./assets/api-flow-v2.svg" width="720" alt="Fluxo conceitual de uma requisição autenticada e sua resposta pela API" />
-<img src="./assets/architecture-v2.svg" width="720" alt="Organização conceitual do Back-End em rotas, controllers, services e models" />
-<img src="./assets/terminal-tests-v2.svg" width="720" alt="Resultado documentado do projeto em equipe: 490 testes aprovados e 3.163 asserções" />
+<img src="./assets/testes.svg" width="560" alt="Navalha Clássica, 450 testes aprovados e 2.595 asserções. Sistema APR, 490 testes aprovados e 3.163 asserções." />
 
-<sub>Diagramas conceituais e representação do resultado documentado da suíte de testes; não são uma execução ao vivo.</sub>
+## Tecnologias
 
----
+**Principais linguagens, frameworks e bancos de dados**
 
-### 📊 Estatísticas
+<img src="./assets/tecnologias.svg" width="464" alt="PHP, Laravel, PostgreSQL, MySQL, SQLite, JavaScript, HTML e CSS" />
+
+**Ferramentas**
+
+<img height="48" src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,netlify&amp;theme=dark" alt="Git, GitHub, Docker, Linux, VS Code, Postman e Netlify" />
+
+**Também estou estudando**
+
+<img height="48" src="https://skillicons.dev/icons?i=nodejs,express,mongodb,py&amp;theme=dark" alt="Node.js, Express, MongoDB e Python" />
+
+## 📊 Estatísticas
 
 <p align="left">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=caiomarcellino11&amp;show_icons=true&amp;theme=tokyonight&amp;locale=pt-br" alt="Estatísticas do GitHub" />

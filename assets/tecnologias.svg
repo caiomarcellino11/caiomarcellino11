@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="464" height="68" viewBox="0 0 464 68" role="img" aria-labelledby="title desc">
-<title id="title">Principais tecnologias</title><desc id="desc">PHP, Laravel, PostgreSQL, MySQL, SQLite, JavaScript, HTML5 e CSS3. Logos coloridas sobem e descem em sequência com pausas.</desc>
-<style>text{font-family:system-ui,Segoe UI,sans-serif} .mono{font-family:ui-monospace,Consolas,monospace} .wave{animation:wave 10s ease-in-out infinite both}@keyframes wave{0%,24%,100%{transform:translateY(0)}12%{transform:translateY(-9px)}}
+<title id="title">Principais tecnologias</title><desc id="desc">PHP, Laravel, PostgreSQL, MySQL, SQLite, JavaScript, HTML5 e CSS3. Logos coloridas sobem e descem em sequência uma vez.</desc>
+<style>text{font-family:system-ui,Segoe UI,sans-serif} .mono{font-family:ui-monospace,Consolas,monospace} .wave{animation:wave 3s ease-in-out 1 both}@keyframes wave{0%,100%{transform:translateY(0)}45%{transform:translateY(-5px);filter:brightness(1.35)}}
 @media (prefers-reduced-motion: reduce) { * {animation:none!important;} }
 </style>
 <!-- Brand glyphs from Simple Icons, https://simpleicons.org/ (CC0); trademarks belong to their owners. -->
